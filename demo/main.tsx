@@ -1,10 +1,12 @@
 import { StrictMode, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 
-import { Modal, useModal } from '../src/entry';
+import { Modal, useModal } from '../src/index';
 
-import type { ModalAnimation } from '../src/entry';
+import type { ModalAnimation } from '../src/index';
 
+/* Стили библиотеки подключаются явно, как у пользователей пакета */
+import '../src/modal.css';
 import './demo.css';
 
 const ANIMATIONS: Array<{ value: ModalAnimation; label: string; text: string }> = [
