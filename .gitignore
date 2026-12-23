@@ -3,4 +3,3 @@ dist
 demo-dist
 coverage
 *.log
-.claude
